@@ -2,5 +2,5 @@
 fastapi>=0.162.0,<1
 numpy>=2.5,<3
 psutil>=7.2,<8
-pyzmq>=27.2,<28
+pyzmq>=27.3.0,<28
 threadpoolctl>=3.6,<4
